@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NETRA — Robot Mission Control</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-box">N</div>
+      <div>
+        <div class="brand-title">NETRA</div>
+        <div class="brand-sub">ROBOT MISSION CONTROL</div>
+      </div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Fleet</a>
+      <a href="#">Telemetry</a>
+      <a href="#">Alerts</a>
+    </nav>
+
+    <div class="status-group">
+      <div class="system-status">
+        <span class="dot"></span>
+        <span>SYSTEM ONLINE</span>
+      </div>
+      <span class="clock" id="clock">9:53:52 PM</span>
+      <button class="dispatch-btn" id="dispatchBtn">+ Dispatch Mission</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="kpi-grid">
+      <article class="card">
+        <div class="card-label">Rovers Online</div>
+        <div class="card-value" id="roversValue">6/6</div>
+        <div class="card-sub">Active rover units</div>
+      </article>
+
+      <article class="card">
+        <div class="card-label">Average Battery</div>
+        <div class="card-value" id="batteryValue">64.83 %</div>
+        <div class="card-sub">Fleet battery level</div>
+      </article>
+
+      <article class="card">
+        <div class="card-label">Open Alerts</div>
+        <div class="card-value" id="alertsValue">0</div>
+        <div class="card-sub">Requires attention</div>
+      </article>
+
+      <article class="card">
+        <div class="card-label">Distance Today</div>
+        <div class="card-value" id="distanceValue">13.6 km</div>
+        <div class="card-sub">Total simulated distance</div>
+      </article>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
